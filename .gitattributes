@@ -1,0 +1,5 @@
+# Keep the GitHub archive, which micro's plugin manager downloads, to the
+# plugin itself.
+dev/ export-ignore
+img/ export-ignore
+scripts/ export-ignore
