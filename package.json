@@ -1,6 +1,6 @@
 {
   "name": "micro-mojokai-theme",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "private": true,
   "description": "Mojokai: a truecolor Monokai-style colorscheme for the micro editor",
   "scripts": {

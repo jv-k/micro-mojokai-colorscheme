@@ -1,3 +1,9 @@
+## 1.1.0 (2026-12-03)
+- chore: updated package.json, updated mojokai.lua, updated CHANGELOG.md, bumped 1.0.4 -> 1.1.0
+- docs: describe the plugin install and the plugin-channel step of a release
+- feat(plugin): package Mojokai as a micro plugin
+- docs(readme): explain the -tc suffix in the colorscheme name
+
 ## 1.0.4 (2026-10-02)
 - chore: updated package.json, updated CHANGELOG.md, bumped 1.0.3 -> 1.0.4
 - chore(repo): ignore pnpm-lock.yaml

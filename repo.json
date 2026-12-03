@@ -10,6 +10,14 @@
       "truecolor",
       "dark"
     ],
-    "Versions": []
+    "Versions": [
+      {
+        "Version": "1.1.0",
+        "Url": "https://github.com/jv-k/micro-mojokai-colorscheme/archive/v1.1.0.zip",
+        "Require": {
+          "micro": ">=2.0.0"
+        }
+      }
+    ]
   }
 ]
