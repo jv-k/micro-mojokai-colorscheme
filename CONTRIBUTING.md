@@ -35,6 +35,8 @@ To make a release, run this command:
 npm run bump-release
 ```
 
-The command uses [VerBump](https://github.com/jv-k/VerBump). VerBump reads the commit messages and suggests the next version. Then it updates `CHANGELOG.md`, makes a tag, pushes to `origin`, and makes a GitHub release.
+The command uses [VerBump](https://github.com/jv-k/VerBump). VerBump reads the commit messages and suggests the next version. VerBump changes the version in `package.json` and `mojokai.lua`, and `scripts/add-repo-version.mjs` adds the version to `repo.json`. Then VerBump updates `CHANGELOG.md`, commits, makes a tag, pushes to `origin`, and makes a GitHub release. `.verbumprc` holds this setup.
+
+micro's plugin manager reads `repo.json`. After a release, open a pull request on [micro-editor/plugin-channel](https://github.com/micro-editor/plugin-channel) that adds the new version to `plugins/mojokai.json`.
 
 To see the changes before VerBump makes them, run `npm run bump-release -- --dry-run`.

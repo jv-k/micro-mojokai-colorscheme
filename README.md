@@ -11,6 +11,24 @@ Mojokai is a truecolor colorscheme for the [micro](https://micro-editor.github.i
 
 ## Install
 
+Mojokai is a micro plugin. You can also install only the colorscheme file.
+
+### Install as a plugin
+
+1. Clone the repository into the micro plugin directory:
+
+   ```sh
+   git clone https://github.com/jv-k/micro-mojokai-colorscheme.git \
+     "${MICRO_CONFIG_HOME:-$HOME/.config/micro}/plug/mojokai"
+   ```
+
+2. Restart micro.
+3. In micro, press `Ctrl-e` and type `set colorscheme mojokai-tc`.
+
+   The `-tc` suffix means truecolor. micro uses the same suffix for its own truecolor colorschemes, for example `solarized-tc`.
+
+### Install only the colorscheme file
+
 1. Clone the repository:
 
    ```sh
@@ -28,8 +46,6 @@ Mojokai is a truecolor colorscheme for the [micro](https://micro-editor.github.i
    The two commands write to `$MICRO_CONFIG_HOME`. If this variable is not set, they write to `~/.config/micro`.
 
 3. In micro, press `Ctrl-e` and type `set colorscheme mojokai-tc`.
-
-   The `-tc` suffix means truecolor. micro uses the same suffix for its own truecolor colorschemes, for example `solarized-tc`.
 
 ## Install with an AI agent
 
@@ -60,6 +76,7 @@ micro shows the exact colors only when truecolor is on. When truecolor is off, m
 
 How you update depends on how you installed Mojokai:
 
+- If you installed the plugin, run `git -C "${MICRO_CONFIG_HOME:-$HOME/.config/micro}/plug/mojokai" pull`.
 - If you used `npm run copy`, go to your clone of this repository. Run `git pull`, then run `npm run copy` again.
 - If you used `npm run link`, go to your clone of this repository and run `git pull`. The symlink points to the new file.
 - If you used the AI agent prompt, give the prompt to your agent again. The agent shows you the differences and asks before it replaces the old file.
